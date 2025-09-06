@@ -81,7 +81,7 @@ void CFramebuffer::bind() {
 #ifndef GLES2
     glBindFramebuffer(GL_DRAW_FRAMEBUFFER, m_fb);
 #else
-    glBindFramebuffer(GL_FRAMEBUFFER, m_iFb);
+    glBindFramebuffer(GL_FRAMEBUFFER, m_fb);
 #endif
 
     if (g_pHyprOpenGL)
